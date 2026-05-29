@@ -1,0 +1,35 @@
+body { font-family: Arial, sans-serif; padding: 20px; color: #333; background-color: #fafafa; }
+        select, button, input, textarea { padding: 8px; margin: 5px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background-color: #007bff; color: white; cursor: pointer; border: none; padding: 8px 12px; }
+        button:hover { background-color: #0056b3; }
+        #btnAnnulla { background-color: #6c757d; }
+        #btnAnnulla:hover { background-color: #5a6268; }
+        
+        /* Ottimizzazione Tabella per testi lunghi */
+        table { border-collapse: collapse; width: 100%; margin-top: 20px; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        th, td { border: 1px solid #dee2e6; padding: 12px; text-align: left; vertical-align: top; }
+        th { background-color: #f8f9fa; font-weight: bold; }
+        td { max-width: 350px; white-space: normal; word-wrap: break-word; line-height: 1.4; }
+        
+        .controls { margin-bottom: 20px; background: #fff; padding: 15px; border-radius: 8px; border: 1px solid #e3e3e3; }
+        
+        /* Modulo di inserimento/modifica */
+        #formContainer { 
+            border: 1px solid #b8daff; padding: 20px; 
+            background: #e2f0fe; display: none; margin-top: 15px;
+            border-radius: 8px; max-width: 600px;
+        }
+        .form-group { margin-bottom: 12px; display: flex; flex-direction: column; }
+        .form-group label { font-weight: bold; margin-bottom: 5px; text-transform: uppercase; font-size: 12px; color: #495057; }
+        .form-group textarea { resize: vertical; min-height: 100px; font-family: inherit; }
+        
+        /* Codice JSON compatto */
+        .json-output {
+            font-family: monospace; background: #f1f1f1; color: #555;
+            padding: 4px 6px; border-radius: 4px; margin-left: 8px;
+            font-size: 11px; display: inline-block; max-width: 180px;
+            overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+            vertical-align: middle; border: 1px solid #ddd;
+        }
+        .json-output:hover { max-width: none; white-space: normal; word-break: break-all; background: #e2e2e2; }
+        .azione-cell { min-width: 140px; }
